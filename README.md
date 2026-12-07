@@ -1,4 +1,4 @@
-# JK Billing Pro — Free Customer Test Edition v1.1
+# JK Billing Pro — v1.1
 
 A responsive, installable shop-management web app prepared for free customer testing. This is a beta/testing release, not a paid commercial SaaS product.
 
