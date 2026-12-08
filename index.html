@@ -71,4 +71,4 @@ function safeEval(s){if(!/^[0-9.+\-*/()% ]+$/.test(s))throw Error('Invalid chara
 function key(v){if(v==='C')expr='';else if(v==='⌫')expr=expr.slice(0,-1);else if(v==='='){try{expr=String(Number(safeEval(expr).toFixed(4)))}catch(e){alert('Check your calculation');}}else expr+=v;$('calcExpr').textContent=expr||'Ready';calcUpdate()}
 $('keypad').innerHTML=['C','⌫','%','÷','7','8','9','×','4','5','6','−','1','2','3','+','0','.','(',')','='].map(k=>`<button class="${['÷','×','−','+'].includes(k)?'op':k==='='?'equal':''}" onclick="key('${({'÷':'/','×':'*','−':'-'}[k]||k)}')">${k}</button>`).join('');
 $('year').textContent=new Date().getFullYear();$('today').textContent=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});applySettings();renderAll();if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script></body></html>
+</script><script src="./upgrade.js"></script></body></html>
