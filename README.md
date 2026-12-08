@@ -1,50 +1,30 @@
-# JK Billing Pro — v1.1
+# JK Billing
 
-A responsive, installable shop-management web app prepared for free customer testing. This is a beta/testing release, not a paid commercial SaaS product.
+Responsive shop-management and billing web app published from this existing repository.
 
-## Features
-- Dashboard: today's sales and expenses, low-stock count, total stock and recent invoices
-- Sales and printable invoices: multiple products, discount and payment-method record
-- Inventory: products, SKU/barcode text, purchase price, selling price, stock and low-stock threshold
-- Customer directory and purchase history
-- Expense records
-- Reports: all-time sales, expenses, invoice count, average invoice and last-7-days sales
-- Smart calculator with fixed and percentage discount
-- Feedback form with 1–5 rating, bug reports and feature requests
-- Export feedback as CSV for sharing with the app owner
-- CSV exports for products and invoices
-- Shop profile, JSON backup and restore
-- PWA manifest and service worker for installable/offline app shell
+## Current modules
+- Dashboard: today's sales and expenses, low-stock alerts, stock quantity and recent sales
+- Sales invoices: multi-item bills, discounts, payment method, stock deduction and print
+- Purchase invoices: supplier, date, item quantities and unit purchase cost; saving a purchase increases stock and updates product purchase cost
+- Inventory: add, edit, search and delete products with SKU/barcode text, category, purchase price, selling price, stock and low-stock threshold
+- Owner-managed categories: starter choices include Grocery, Electronics, Mobile Accessories and General Store; the shop owner can add more categories while entering products
+- Customers, expenses, reports and smart calculator
+- CSV exports, JSON backup and restore
+- Installable PWA shell with service-worker cache
 
-## Explicitly not included
-- No Outstanding Dues or customer credit ledger
-- No amount-due dashboard, due collection, or post-sale payment collection
-- No subscription, licensing, paid plans, or payment gateway
-- No cloud sync, server login, or multi-user accounts
+## Important limitations
+- This is a browser-based single-device app. Records are stored in that browser's local storage; they do not sync between devices or users.
+- Download backups regularly. Clearing browser data or losing the device can remove records.
+- No Outstanding Dues/customer credit ledger is included, as previously requested.
+- No server login, cloud database, multi-user permissions, automatic cloud backup, payment gateway or subscription system is included.
+- This is not certified GST/accounting software. Verify tax and statutory invoice requirements before using it for official accounting.
+- Use sample data first and verify totals, stock and printouts before relying on it for live business records.
 
-## Free customer testing process
-1. Share the GitHub Pages URL with testers and explain this is a free beta.
-2. Ask each tester to use the app with sample or non-sensitive business data first.
-3. Ask testers to open **Feedback & Rating**, select a rating, choose a feedback type and describe their experience.
-4. Feedback is stored in that tester's browser. They must use **Export feedback CSV** and send the exported file to you; entries do not automatically reach the app owner.
-5. Ask testers to report device/browser, steps to reproduce, expected result and actual result for bugs.
-6. Review feedback, fix issues, test backups/restores and print layouts, then publish a new version.
+## GitHub Pages
+This repository is intended to publish from the `main` branch and repository root (`/ `). In GitHub, open **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. If Pages is already enabled, new commits deploy automatically.
 
-## Publish free with GitHub Pages
-1. Extract this ZIP.
-2. Create a GitHub repository, e.g. `jk-billing-pro`.
-3. Upload `index.html`, `manifest.json`, and `sw.js` to the repository root.
-4. Open Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
-5. Wait for deployment and open the HTTPS Pages URL.
-6. On Android Chrome, choose Install app / Add to Home screen.
-
-## Important limitations and safe testing
-- Data is stored in the browser's localStorage on that device. It does not automatically sync between devices or testers.
-- Browser reset, clearing site data, or device loss may remove records. Download backups regularly.
-- The app is not a GST-certified accounting product. Check local tax/invoice requirements before using it for statutory records.
-- No online account security or server-side access control is included. Do not enter highly sensitive customer data, card data, passwords or identity numbers.
-- The feedback form stores responses locally. It does not transmit them automatically. Export and share the CSV manually.
-- Use sample/test records first and independently verify totals and stock before relying on it in live operations.
-
-## Future paid launch checklist (not enabled in this free edition)
-Before charging customers, plan secure shop accounts and data separation, cloud database and backups, role permissions, audit history, privacy policy, terms of service, support process, licensing/subscription management, payment integration, migration strategy and security testing. Do not advertise these features until implemented and tested.
+## Files
+- `index.html` — main application
+- `upgrade.js` — purchase invoice module
+- `manifest.json` — installable app metadata
+- `sw.js` — offline app-shell cache
