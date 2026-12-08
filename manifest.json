@@ -1,10 +1,10 @@
 {
-  "name": "JK Billing Pro - Free Customer Test Edition",
+  "name": "JK Billing",
   "short_name": "JK Billing",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f6f4",
   "theme_color": "#116149",
-  "description": "Free beta shop management and billing app for customer testing"
+  "description": "JK Billing shop management and billing application"
 }
